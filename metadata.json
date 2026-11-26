@@ -1,0 +1,6 @@
+{
+  "name": "Iron Horizon",
+  "description": "Single-player 2.5D top-down tank combat game with dynamic tilt perspective, destructible urban terrain, ricochet physics, and escalating enemy waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
